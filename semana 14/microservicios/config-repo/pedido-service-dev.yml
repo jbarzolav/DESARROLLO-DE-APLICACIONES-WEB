@@ -1,0 +1,10 @@
+server:
+  port: 8084
+spring:
+  datasource:
+    url: jdbc:h2:file:./.lab-data/bd_pedido
+    username: sa
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+lab:
+  delay-ms: 0
