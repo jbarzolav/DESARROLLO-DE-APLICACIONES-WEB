@@ -1,0 +1,7 @@
+apiVersion: 1
+providers:
+  - name: Semana 15
+    folder: Laboratorio 15
+    type: file
+    options:
+      path: ${LAB_GRAFANA_DASHBOARDS}

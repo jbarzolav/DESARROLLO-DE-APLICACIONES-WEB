@@ -1,0 +1,10 @@
+server:
+  port: 8083
+spring:
+  datasource:
+    url: jdbc:h2:file:./.lab-data/bd_producto
+    username: sa
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+lab:
+  delay-ms: 0
